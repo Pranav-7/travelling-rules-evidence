@@ -1,0 +1,33 @@
+{
+  "name": "travelling-rules-evidence",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proof of concept: a pledge of tokenised fund units proves it is allowed, on any venue and any chain, without saying who holds the units.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.10"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "start": "node start.js",
+    "start:dev-proofs": "node start.js --dev-proofs",
+    "build": "npm run build -w @tre/circuits && npm run build -w @tre/contracts && npm run build -w @tre/web",
+    "test": "npm test -w @tre/circuits && npm test -w @tre/contracts && npm test -w @tre/demo",
+    "test:fast": "PROOF_SYSTEM=dev npm test -w @tre/circuits && PROOF_SYSTEM=dev npm test -w @tre/contracts && PROOF_SYSTEM=dev npm test -w @tre/demo",
+    "typecheck": "tsc -p tsconfig.json && tsc -p apps/web/tsconfig.json",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "prettier": "3.3.3"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@4.69.2"
+  }
+}

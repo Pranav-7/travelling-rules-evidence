@@ -1,0 +1,19 @@
+{
+  "name": "@tre/demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Plays every party, runs the cases and the replay, and serves the HTTP API for the UI.",
+  "main": "./src/main.ts",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "test": "node --import tsx --test --test-reporter=spec --test-concurrency=1 test/*.test.ts"
+  },
+  "dependencies": {
+    "@tre/circuits": "*",
+    "@tre/contracts": "*",
+    "@tre/shared": "*",
+    "fastify": "5.6.1",
+    "viem": "2.57.13"
+  }
+}

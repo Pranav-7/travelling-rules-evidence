@@ -1,0 +1,16 @@
+{
+  "name": "@tre/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Domain model shared by every party: records, Merkle trees, the checks and the cases.",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./cases": "./src/cases.ts"
+  },
+  "dependencies": {
+    "viem": "2.57.13"
+  }
+}

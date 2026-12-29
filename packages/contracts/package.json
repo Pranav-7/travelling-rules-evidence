@@ -1,0 +1,25 @@
+{
+  "name": "@tre/contracts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The VenueDesk contract, the generated verifier and helpers to deploy and call them.",
+  "main": "./lib/index.ts",
+  "types": "./lib/index.ts",
+  "exports": {
+    ".": "./lib/index.ts"
+  },
+  "scripts": {
+    "build": "node scripts/compile.mjs",
+    "test": "node --import tsx --test --test-reporter=spec --test-concurrency=1 test/*.test.ts"
+  },
+  "dependencies": {
+    "@tre/shared": "*",
+    "hardhat": "2.29.1",
+    "solc": "0.8.28",
+    "viem": "2.57.13"
+  },
+  "devDependencies": {
+    "@tre/circuits": "*"
+  }
+}
